@@ -1,0 +1,9 @@
+[submodule "agri-landing-website"]
+	path = agri-landing-website
+	url = https://github.com/Adam-BH/agritopia-landing-website.git
+[submodule "mobileApp"]
+	path = mobileApp
+	url = https://github.com/Adam-BH/Agritopia.git
+[submodule "iot"]
+	path = iot
+	url = https://github.com/Adam-BH/agritopia-iot.git
